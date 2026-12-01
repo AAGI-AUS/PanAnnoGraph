@@ -1,0 +1,31 @@
+##gff-version 3
+Chr1	MSU_osa1r7	gene	62059	63576	.	+	.	ID=LOC_Os01g01120;Name=LOC_Os01g01120;Note=enolase-phosphatase E1, putative, expressed
+Chr1	MSU_osa1r7	mRNA	62059	63576	.	+	.	ID=LOC_Os01g01120.1;Name=LOC_Os01g01120.1;Parent=LOC_Os01g01120
+Chr1	MSU_osa1r7	exon	62059	62295	.	+	.	ID=LOC_Os01g01120.1:exon_1;Parent=LOC_Os01g01120.1
+Chr1	MSU_osa1r7	exon	62385	62905	.	+	.	ID=LOC_Os01g01120.1:exon_2;Parent=LOC_Os01g01120.1
+Chr1	MSU_osa1r7	exon	62996	63114	.	+	.	ID=LOC_Os01g01120.1:exon_3;Parent=LOC_Os01g01120.1
+Chr1	MSU_osa1r7	exon	63248	63576	.	+	.	ID=LOC_Os01g01120.1:exon_4;Parent=LOC_Os01g01120.1
+Chr1	MSU_osa1r7	five_prime_UTR	62059	62103	.	+	.	ID=LOC_Os01g01120.1:utr_1;Parent=LOC_Os01g01120.1
+Chr1	MSU_osa1r7	CDS	62104	62295	.	+	.	ID=LOC_Os01g01120.1:cds_1;Parent=LOC_Os01g01120.1
+Chr1	MSU_osa1r7	CDS	62385	62905	.	+	.	ID=LOC_Os01g01120.1:cds_2;Parent=LOC_Os01g01120.1
+Chr1	MSU_osa1r7	CDS	62996	63114	.	+	.	ID=LOC_Os01g01120.1:cds_3;Parent=LOC_Os01g01120.1
+Chr1	MSU_osa1r7	CDS	63248	63345	.	+	.	ID=LOC_Os01g01120.1:cds_4;Parent=LOC_Os01g01120.1
+Chr1	MSU_osa1r7	three_prime_UTR	63346	63576	.	+	.	ID=LOC_Os01g01120.1:utr_2;Parent=LOC_Os01g01120.1
+Chr1	MSU_osa1r7	gene	63244	66302	.	-	.	ID=LOC_Os01g01130;Name=LOC_Os01g01130;Note=snurportin-1, putative, expressed
+Chr1	MSU_osa1r7	mRNA	63244	66302	.	-	.	ID=LOC_Os01g01130.1;Name=LOC_Os01g01130.1;Parent=LOC_Os01g01130
+Chr1	MSU_osa1r7	exon	65628	66302	.	-	.	ID=LOC_Os01g01130.1:exon_1;Parent=LOC_Os01g01130.1
+Chr1	MSU_osa1r7	exon	65248	65431	.	-	.	ID=LOC_Os01g01130.1:exon_2;Parent=LOC_Os01g01130.1
+Chr1	MSU_osa1r7	exon	64902	65152	.	-	.	ID=LOC_Os01g01130.1:exon_3;Parent=LOC_Os01g01130.1
+Chr1	MSU_osa1r7	exon	64665	64779	.	-	.	ID=LOC_Os01g01130.1:exon_4;Parent=LOC_Os01g01130.1
+Chr1	MSU_osa1r7	exon	64339	64431	.	-	.	ID=LOC_Os01g01130.1:exon_5;Parent=LOC_Os01g01130.1
+Chr1	MSU_osa1r7	exon	63877	64020	.	-	.	ID=LOC_Os01g01130.1:exon_6;Parent=LOC_Os01g01130.1
+Chr1	MSU_osa1r7	exon	63244	63783	.	-	.	ID=LOC_Os01g01130.1:exon_7;Parent=LOC_Os01g01130.1
+Chr1	MSU_osa1r7	five_prime_UTR	65951	66302	.	-	.	ID=LOC_Os01g01130.1:utr_2;Parent=LOC_Os01g01130.1
+Chr1	MSU_osa1r7	CDS	65628	65950	.	-	.	ID=LOC_Os01g01130.1:cds_1;Parent=LOC_Os01g01130.1
+Chr1	MSU_osa1r7	CDS	65248	65431	.	-	.	ID=LOC_Os01g01130.1:cds_2;Parent=LOC_Os01g01130.1
+Chr1	MSU_osa1r7	CDS	64902	65152	.	-	.	ID=LOC_Os01g01130.1:cds_3;Parent=LOC_Os01g01130.1
+Chr1	MSU_osa1r7	CDS	64665	64779	.	-	.	ID=LOC_Os01g01130.1:cds_4;Parent=LOC_Os01g01130.1
+Chr1	MSU_osa1r7	CDS	64339	64431	.	-	.	ID=LOC_Os01g01130.1:cds_5;Parent=LOC_Os01g01130.1
+Chr1	MSU_osa1r7	CDS	63877	64020	.	-	.	ID=LOC_Os01g01130.1:cds_6;Parent=LOC_Os01g01130.1
+Chr1	MSU_osa1r7	CDS	63670	63783	.	-	.	ID=LOC_Os01g01130.1:cds_7;Parent=LOC_Os01g01130.1
+Chr1	MSU_osa1r7	three_prime_UTR	63244	63669	.	-	.	ID=LOC_Os01g01130.1:utr_1;Parent=LOC_Os01g01130.1

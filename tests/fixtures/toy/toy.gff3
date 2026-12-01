@@ -1,0 +1,16 @@
+##gff-version 3
+##sequence-region chr1 1 223
+chr1	toy	gene	31	118	.	+	.	ID=TOY_gA;Name=toy_gene_A
+chr1	toy	mRNA	31	118	.	+	.	ID=TOY_gA.1;Parent=TOY_gA
+chr1	toy	five_prime_UTR	31	50	.	+	.	Parent=TOY_gA.1
+chr1	toy	exon	31	65	.	+	.	ID=TOY_gA.1.exon1;Parent=TOY_gA.1
+chr1	toy	exon	86	118	.	+	.	ID=TOY_gA.1.exon2;Parent=TOY_gA.1
+chr1	toy	CDS	51	65	.	+	0	ID=TOY_gA.1.cds1;Parent=TOY_gA.1
+chr1	toy	CDS	86	103	.	+	0	ID=TOY_gA.1.cds2;Parent=TOY_gA.1
+chr1	toy	three_prime_UTR	104	118	.	+	.	Parent=TOY_gA.1
+chr1	toy	gene	155	201	.	-	.	ID=TOY_gB;Name=toy_gene_B
+chr1	toy	mRNA	155	201	.	-	.	ID=TOY_gB.1;Parent=TOY_gB
+chr1	toy	three_prime_UTR	155	168	.	-	.	Parent=TOY_gB.1
+chr1	toy	exon	155	201	.	-	.	ID=TOY_gB.1.exon1;Parent=TOY_gB.1
+chr1	toy	CDS	169	186	.	-	0	ID=TOY_gB.1.cds1;Parent=TOY_gB.1
+chr1	toy	five_prime_UTR	187	201	.	-	.	Parent=TOY_gB.1

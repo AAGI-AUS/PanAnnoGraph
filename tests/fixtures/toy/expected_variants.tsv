@@ -1,0 +1,16 @@
+id	chrom	start0	ref	alt	carriers	gene	consequence	protein	note
+V10	chr1	35	G	T	ALT1	TOY_gA	5_prime_UTR_variant	-	5'UTR offset 5
+V05	chr1	51	T	C	ALT3	TOY_gA	start_lost	p.Met1Thr	ATG>ACG
+V07	chr1	56	-	AAC	ALT3	TOY_gA	inframe_insertion	p.Ala2_Glu3insAsn	insert AAC after CDS 5
+V01	chr1	58	A	G	ALT1,ALT4	TOY_gA	synonymous_variant	p.Glu3=	GAA>GAG
+V02	chr1	60	T	C	ALT1	TOY_gA	missense_variant	p.Phe4Ser	TTC>TCC
+V09	chr1	73	C	T	ALT1	TOY_gA	intron_variant	-	intron offset 8 C>T
+V06	chr1	87	A	-	ALT5	TOY_gA	frameshift_variant	p.Phe7Serfs	delete A (CDS 17); codon 6 GGA>GGT is silent, first changed residue is 7
+V08	chr1	91	CGG	-	ALT3	TOY_gA	inframe_deletion	p.Arg8del	delete CGG (CDS 21-23)
+V03	chr1	98	G	A	ALT2	TOY_gA	stop_gained	p.Trp10Ter	TGG>TAG
+V04	chr1	100	T	C	ALT4	TOY_gA	stop_lost	p.Ter11Gln	TAA>CAA
+V11	chr1	107	A	T	ALT1	TOY_gA	3_prime_UTR_variant	-	3'UTR offset 4
+V12	chr1	128	G	T	ALT4	-	intergenic_variant	-	spacer offset 10
+V15	chr1	174	C	T	ALT1	TOY_gB	synonymous_variant	p.Gly4=	GGG>GGA (CDS strand)
+V14	chr1	178	C	T	ALT2	TOY_gB	stop_gained	p.Trp3Ter	TGG>TAG (CDS strand)
+V13	chr1	180	T	G	ALT1	TOY_gB	missense_variant	p.Lys2Asn	AAA>AAC (CDS strand)

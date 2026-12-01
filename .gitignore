@@ -1,0 +1,45 @@
+# Data (large; see docs/DATA_SOURCES.md for how to obtain)
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+*.gfa
+*.gfa.gz
+*.gaf
+*.gbz
+*.xg
+*.fa
+*.fasta
+*.fna
+*.zip
+results/*
+!results/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+*.egg-info/
+.pytest_cache/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Toy test fixtures are small and committed on purpose
+!tests/fixtures/
+!tests/fixtures/**
+
+# gfaidx index files (large)
+data/indexed/*
+
+# Secrets and private environments (none are used; kept out of git as a precaution)
+.env
+.env.*
+*.pem
+*.key
+.venv-*/
